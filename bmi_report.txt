@@ -1,0 +1,4 @@
+Weight: 50.0 kg
+Height: 180.0 m
+BMI: 0.0
+Category: Underweight
